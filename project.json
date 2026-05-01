@@ -1,0 +1,28 @@
+{
+  "overview": "A single-page, high-converting product landing page for Zendecorum, a luxury Indian skincare brand selling the Lymphatic Contour Face Brush™. Designed for Meta ad traffic with 12 editorial sections, luxury blush/terracotta aesthetic, animated social proof, and Shopify integration placeholders.",
+  "features": [
+    "Hero section with star rating, benefit badges, urgency counter, and Shopify form placeholder",
+    "Dermatologist endorsement strip with editorial quote styling",
+    "Animated media logos marquee (Vogue, Marie Claire, Forbes, Cosmopolitan)",
+    "Before & After transformation cards with authentic testimonials",
+    "How It Works 3-step mechanism section",
+    "6 Benefits grid with hover lift effects",
+    "Video proof section placeholder",
+    "Story testimonials with swipeable cards on mobile",
+    "Competitor comparison table",
+    "FAQ accordion with smooth animations",
+    "Money back guarantee banner",
+    "Final CTA block with sticky bottom bar"
+  ],
+  "category": "e-commerce",
+  "tags": [
+    "landing-page",
+    "skincare",
+    "ecommerce",
+    "luxury",
+    "mobile-first",
+    "shopify",
+    "indian-brand"
+  ],
+  "last_updated": "2026-05-01T07:06:00.403Z"
+}
